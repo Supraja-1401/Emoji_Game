@@ -1,0 +1,22 @@
+/* Write your code here. */
+.emoji-game-bg {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #9796f0, #fbc7d4);
+  font-family: Roboto;
+}
+
+.game-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.emoji-list {
+  width: 90%;
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

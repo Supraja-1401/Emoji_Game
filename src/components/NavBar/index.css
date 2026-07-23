@@ -1,0 +1,35 @@
+/* Write your code here. */
+.nav-bar {
+  background-color: #ffffff33;
+  border: 1px solid #ffffff30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  color: #ffffff;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.logo-container h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.scores-container {
+  display: flex;
+}
+
+.scores-container p {
+  margin-left: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
